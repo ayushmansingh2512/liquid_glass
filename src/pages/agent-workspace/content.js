@@ -313,7 +313,6 @@ export const SOLUTIONS = [
     tldrLabel: "Goal",
     tldr: "A flexible, scalable and context-aware reply system built for speed, attachments, smart responses, and multi-channel workflow",
     tabs: {
-      before: { caption: "Legacy chat composer" },
       now: {
         status: "shipped",
         image: composer,
